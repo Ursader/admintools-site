@@ -3,13 +3,13 @@
 <section class="band field" id="status"><div class="in split">
 <div><h2>Where it stands</h2><a class="button" href="https://github.com/Ursader/admintools-site">Follow on GitHub</a></div>
 <dl>
-<div><dt>Working now</dt><dd>All 86 tools are built. The Active Directory and remote management functions are tested against a Windows Server lab.</dd></div>
-<div><dt>Before release</dt><dd>Azure and Entra have been tested only with sample data and still need testing with live tenants. A signed installer and sign-in to the app with MFA are also planned.</dd></div>
+<div><dt>Working now</dt><dd>All 87 tools are built. The Active Directory and remote management functions are tested against a Windows Server lab.</dd></div>
+<div><dt>Before release</dt><dd>Azure, Entra, VMware and Proxmox have been tested only with sample data and still need testing with live tenants and servers. A signed installer and sign-in to the app with MFA are also planned.</dd></div>
 <div><dt>You will need</dt><dd>Windows 11, and a network path to what you manage, such as the office network or a client’s VPN. Windows 10 is not tested yet.</dd></div>
 </dl>
 </div></section>
 </main>
-<footer><div class="in"><p>Screenshots show sample and lab data. AdminTools is an independent project, not affiliated with or endorsed by Microsoft. Microsoft, Windows, Active Directory, Azure and Entra are trademarks of the Microsoft group of companies.</p><p><a href="https://github.com/Ursader/admintools-site">GitHub</a></p></div></footer>
+<footer><div class="in"><p>Screenshots show sample and lab data. AdminTools is an independent project, not affiliated with or endorsed by Microsoft, Broadcom or Proxmox. Microsoft, Windows, Active Directory, Azure and Entra are trademarks of the Microsoft group of companies. VMware is a trademark of Broadcom, and Proxmox of Proxmox Server Solutions GmbH.</p><p><a href="https://github.com/Ursader/admintools-site">GitHub</a></p></div></footer>
 <script src="site.js"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # AdminTools website
 
-The website for AdminTools, a Windows app with 86 tools for networks, Active Directory, Windows computers, Azure and Entra.
+The website for AdminTools, a Windows app with 87 tools for networks, Active Directory, Windows computers, Azure and Entra.
 
 **https://ursader.github.io/admintools-site/**
 

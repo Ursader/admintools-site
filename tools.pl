@@ -5,7 +5,7 @@ my %kind=(computer=>'PC',domain=>'AD',cloud=>'AZ'); my %all;
 sub h { my $t=shift; $t=~s/&/&amp;/g; $t=~s/</&lt;/g; $t=~s/"/&quot;/g; $t }
 my $s=qr/"((?:[^"\\]|\\.)*)"/;
 while(<>){
-  next unless /^\s+(tool|ask|computer|domain|cloud)\("[\w-]+", $s, (?:(\w+), )?'[^']+', $s, (.*)/;
+  next unless /^\s+(?:Tool \{.*?\.\.)?(tool|ask|computer|domain|cloud)\("[\w-]+", $s, (?:(\w+), )?'[^']+', $s, (.*)/;
   my($f,$t,$c,$a,$rest)=($1,$2,$3,$4,$5); $c//=$kind{$f};
   my @more=$rest=~/$s/g; my $also=$f eq 'ask'?$more[1]:$more[0];
   push @{$all{$c}},[$t,$a,$also//''];
