@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>AdminTools: network, Active Directory and Azure tools in one Windows app</title>
+<meta name="description" content="86 tools for system administrators and MSPs in one Windows app: networks, Active Directory, remote computers, Azure and Entra, kept separate for each client.">
+<meta name="theme-color" content="#4b4fb5">
+<link rel="canonical" href="https://ursader.github.io/admintools-site/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AdminTools">
+<meta property="og:description" content="86 tools for networks, Active Directory, Windows computers, Azure and Entra in one Windows app.">
+<meta property="og:url" content="https://ursader.github.io/admintools-site/">
+<meta property="og:image" content="https://ursader.github.io/admintools-site/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AdminTools: one window for every network you look after">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AdminTools","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 11","description":"86 tools for system administrators and MSPs in one Windows app.","url":"https://ursader.github.io/admintools-site/"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="in">
+<a class="brand" href="#main"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="3" width="28" height="26" rx="5" fill="#fff"/><path d="M2 8a5 5 0 0 1 5-5h5v26H7a5 5 0 0 1-5-5z" fill="#fff" fill-opacity=".55"/><path d="M12 3v26" stroke="var(--c)" stroke-width="2"/><path d="M17 11h8M17 16h8M17 21h5" stroke="var(--c)" stroke-width="2.4" stroke-linecap="round"/></svg>AdminTools</a>
+<nav aria-label="Sections"><a class="wide" href="#clients">Clients</a><a href="#tools">Tools</a><a href="#security">Security</a><a href="#status">Status</a></nav>
+</div></header>
+<main id="main">
+<section class="band hero"><div class="in">
+<div class="top">
+<h1>One window for every network you look after</h1>
+<div><p class="lead">AdminTools brings 86 tools for networks, Active Directory, Windows computers, Azure and Entra into one Windows app, for in-house IT teams and MSPs.</p>
+<p class="note">In development. Not available to download yet.</p></div>
+</div>
+<fieldset class="switch"><legend>Switch client:</legend>
+<button type="button" value="contoso" aria-pressed="true">Contoso</button>
+<button type="button" value="fabrikam" aria-pressed="false">Fabrikam</button>
+<button type="button" value="northwind" aria-pressed="false">Northwind</button></fieldset>
+<div class="stage">
+<img class="on" data-client="contoso" src="img/home-contoso.png" srcset="img/home-contoso-1x.png 1240w, img/home-contoso.png 2480w" sizes="(max-width:900px) 860px, min(90vw,1240px)" width="2480" height="1560" alt="AdminTools home page for the client Contoso, with a blue-violet client bar, favorite tools and a box to check any computer or address" fetchpriority="high">
+<img data-client="fabrikam" src="img/home-fabrikam.png" srcset="img/home-fabrikam-1x.png 1240w, img/home-fabrikam.png 2480w" sizes="(max-width:900px) 860px, min(90vw,1240px)" width="2480" height="1560" alt="The same page for the client Fabrikam, now with a green client bar" loading="lazy" aria-hidden="true">
+<img data-client="northwind" src="img/home-northwind.png" srcset="img/home-northwind-1x.png 1240w, img/home-northwind.png 2480w" sizes="(max-width:900px) 860px, min(90vw,1240px)" width="2480" height="1560" alt="The same page for the client Northwind, now with a red client bar" loading="lazy" aria-hidden="true">
+</div>
+</div></section>
+
+<section class="band" id="clients"><div class="in split">
+<h2>You can always see whose network you’re in</h2>
+<div class="points">
+<div><h3>Every client has a color</h3><p>The client’s name and color stay on screen in every tool, so a password reset doesn’t land in the wrong domain.</p></div>
+<div><h3>Nothing is shared between clients</h3><p>Each client has its own saved computers, domains, subnets, encrypted credentials and audit log. Switching client closes the connections of the last one.</p></div>
+<div><h3>A second check before you connect</h3><p>If a domain isn’t one of the client’s saved domains, AdminTools says so and asks before it goes on.</p></div>
+<div><h3>Only one company?</h3><p>Use a single profile and leave the client list alone.</p></div>
+</div>
+</div></section>
+
+<section class="band field"><div class="in">
+<div class="row">
+<div><h2>Find where the network breaks</h2><p>Watch many hosts at once, follow loss and delay hop by hop, scan addresses and ports, and see which device is on which switch port.</p><p>Email, DNS, certificate and domain expiry checks are here too, and every list exports to CSV.</p></div>
+<div class="shot"><img src="img/ping.png" srcset="img/ping-1x.png 1240w, img/ping.png 2480w" sizes="(max-width:600px) 680px, (max-width:900px) 90vw, 780px" width="2480" height="1560" loading="lazy" alt="Ping monitor watching six hosts: four reply, and two time out with 100% loss"></div>
+</div>
+<div class="row right">
+<div><h2>Handle daily Active Directory work, and what it hides</h2><p>Find, create, unlock, move and disable accounts, and reset passwords. Read LAPS and BitLocker recovery passwords when you have the rights.</p><p>The security check looks for the settings attackers use, such as old administrator passwords and unconstrained delegation. It changes nothing.</p></div>
+<div class="shot"><img src="img/security.png" srcset="img/security-1x.png 1240w, img/security.png 2480w" sizes="(max-width:600px) 680px, (max-width:900px) 90vw, 780px" width="2480" height="1560" loading="lazy" alt="AD security check of a test domain, with three warnings and the remaining checks passed"></div>
+</div>
+</div></section>
+
+<section class="band night"><div class="in">
+<div class="row right">
+<div><h2>See what Azure is costing and exposing</h2><p>Find machines that are stopped but still billed, resources nothing uses, ports open to the internet, missing backups, and accounts without MFA.</p><p>Sign in through your browser, so MFA works as usual. The Azure tools only read, apart from starting, stopping and restarting virtual machines.</p></div>
+<div class="shot"><img src="img/azure.png" srcset="img/azure-1x.png 1240w, img/azure.png 2480w" sizes="(max-width:600px) 680px, (max-width:900px) 90vw, 780px" width="2480" height="1560" loading="lazy" alt="Azure virtual machines in the dark theme, with one machine marked Stopped, still billed. Sample data."></div>
+</div>
+</div></section>
+
+<section class="band" id="security"><div class="in">
+<div class="head"><h2>What it does with your access</h2><p>AdminTools holds powerful accounts, so here is how it treats them.</p></div>
+<dl>
+<div><dt>Saved credentials</dt><dd>Encrypted with Windows data protection (DPAPI) for your Windows account, in a separate vault for each client. Another user, or a copy on another computer, can’t open them.</dd></div>
+<div><dt>Copied passwords</dt><dd>Kept out of clipboard history and cleared after 30 seconds.</dd></div>
+<div><dt>Active Directory</dt><dd>Traffic is always signed and encrypted, including from a PC outside the domain.</dd></div>
+<div><dt>Remote computers</dt><dd>Uses Windows Remote Management, over HTTPS if you choose. No agent to install.</dd></div>
+<div><dt>Azure and Entra</dt><dd>You sign in on Microsoft’s own page, so AdminTools never sees your password. You can use your own app registration to control what it may read.</dd></div>
+<div><dt>Changes</dt><dd>Risky actions ask first and name exactly what will change, with No as the default. They are written to the client’s audit log.</dd></div>
+<div><dt>Telemetry</dt><dd>None. Tools that need an outside service contact it directly, such as rdap.org for domain expiry or Cloudflare for the internet speed test.</dd></div>
+</dl>
+</div></section>
+
+<section class="band color"><div class="in">
+<ul class="figures">
+<li><b>29 MB</b>One program file, with no .NET runtime to install</li>
+<li><b>0.2 s</b>From starting it to a window on screen</li>
+<li><b>1.1 s</b>To scan 254 addresses</li>
+<li><b>49 ms</b>To sort a list of 20,000 rows</li>
+</ul>
+<p class="small">Measured on our development PC in December 2026. The scan ran on a virtual lab network with two devices, so real networks can take longer.</p>
+</div></section>
+
+<section class="band" id="tools"><div class="in">
+<div class="head"><h2>All 86 tools</h2></div>
+<div class="find" hidden><label for="find">Find a tool</label><input id="find" type="search" autocomplete="off" placeholder="Try lockout, MFA or slow internet"><output id="count" for="find"></output></div>

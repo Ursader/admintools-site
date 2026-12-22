@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>AdminTools: network, Active Directory and Azure tools in one Windows app</title>
+<meta name="description" content="86 tools for system administrators and MSPs in one Windows app: networks, Active Directory, remote computers, Azure and Entra, kept separate for each client.">
+<meta name="theme-color" content="#4b4fb5">
+<link rel="canonical" href="https://ursader.github.io/admintools-site/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AdminTools">
+<meta property="og:description" content="86 tools for networks, Active Directory, Windows computers, Azure and Entra in one Windows app.">
+<meta property="og:url" content="https://ursader.github.io/admintools-site/">
+<meta property="og:image" content="https://ursader.github.io/admintools-site/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AdminTools: one window for every network you look after">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AdminTools","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 11","description":"86 tools for system administrators and MSPs in one Windows app.","url":"https://ursader.github.io/admintools-site/"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="in">
+<a class="brand" href="#main"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="3" width="28" height="26" rx="5" fill="#fff"/><path d="M2 8a5 5 0 0 1 5-5h5v26H7a5 5 0 0 1-5-5z" fill="#fff" fill-opacity=".55"/><path d="M12 3v26" stroke="var(--c)" stroke-width="2"/><path d="M17 11h8M17 16h8M17 21h5" stroke="var(--c)" stroke-width="2.4" stroke-linecap="round"/></svg>AdminTools</a>
+<nav aria-label="Sections"><a class="wide" href="#clients">Clients</a><a href="#tools">Tools</a><a href="#security">Security</a><a href="#status">Status</a></nav>
+</div></header>
+<main id="main">
+<section class="band hero"><div class="in">
+<div class="top">
+<h1>One window for every network you look after</h1>
+<div><p class="lead">AdminTools brings 86 tools for networks, Active Directory, Windows computers, Azure and Entra into one Windows app, for in-house IT teams and MSPs.</p>
+<p class="note">In development. Not available to download yet.</p></div>
+</div>
+<fieldset class="switch"><legend>Switch client:</legend>
+<button type="button" value="contoso" aria-pressed="true">Contoso</button>
+<button type="button" value="fabrikam" aria-pressed="false">Fabrikam</button>
+<button type="button" value="northwind" aria-pressed="false">Northwind</button></fieldset>
+<div class="stage">
+<img class="on" data-client="contoso" src="img/home-contoso.png" srcset="img/home-contoso-1x.png 1240w, img/home-contoso.png 2480w" sizes="(max-width:900px) 860px, min(90vw,1240px)" width="2480" height="1560" alt="AdminTools home page for the client Contoso, with a blue-violet client bar, favorite tools and a box to check any computer or address" fetchpriority="high">
+<img data-client="fabrikam" src="img/home-fabrikam.png" srcset="img/home-fabrikam-1x.png 1240w, img/home-fabrikam.png 2480w" sizes="(max-width:900px) 860px, min(90vw,1240px)" width="2480" height="1560" alt="The same page for the client Fabrikam, now with a green client bar" loading="lazy" aria-hidden="true">
+<img data-client="northwind" src="img/home-northwind.png" srcset="img/home-northwind-1x.png 1240w, img/home-northwind.png 2480w" sizes="(max-width:900px) 860px, min(90vw,1240px)" width="2480" height="1560" alt="The same page for the client Northwind, now with a red client bar" loading="lazy" aria-hidden="true">
+</div>
+</div></section>
+
+<section class="band" id="clients"><div class="in split">
+<h2>You can always see whose network you’re in</h2>
+<div class="points">
+<div><h3>Every client has a color</h3><p>The client’s name and color stay on screen in every tool, so a password reset doesn’t land in the wrong domain.</p></div>
+<div><h3>Nothing is shared between clients</h3><p>Each client has its own saved computers, domains, subnets, encrypted credentials and audit log. Switching client closes the connections of the last one.</p></div>
+<div><h3>A second check before you connect</h3><p>If a domain isn’t one of the client’s saved domains, AdminTools says so and asks before it goes on.</p></div>
+<div><h3>Only one company?</h3><p>Use a single profile and leave the client list alone.</p></div>
+</div>
+</div></section>
+
+<section class="band field"><div class="in">
+<div class="row">
+<div><h2>Find where the network breaks</h2><p>Watch many hosts at once, follow loss and delay hop by hop, scan addresses and ports, and see which device is on which switch port.</p><p>Email, DNS, certificate and domain expiry checks are here too, and every list exports to CSV.</p></div>
+<div class="shot"><img src="img/ping.png" srcset="img/ping-1x.png 1240w, img/ping.png 2480w" sizes="(max-width:600px) 680px, (max-width:900px) 90vw, 780px" width="2480" height="1560" loading="lazy" alt="Ping monitor watching six hosts: four reply, and two time out with 100% loss"></div>
+</div>
+<div class="row right">
+<div><h2>Handle daily Active Directory work, and what it hides</h2><p>Find, create, unlock, move and disable accounts, and reset passwords. Read LAPS and BitLocker recovery passwords when you have the rights.</p><p>The security check looks for the settings attackers use, such as old administrator passwords and unconstrained delegation. It changes nothing.</p></div>
+<div class="shot"><img src="img/security.png" srcset="img/security-1x.png 1240w, img/security.png 2480w" sizes="(max-width:600px) 680px, (max-width:900px) 90vw, 780px" width="2480" height="1560" loading="lazy" alt="AD security check of a test domain, with three warnings and the remaining checks passed"></div>
+</div>
+</div></section>
+
+<section class="band night"><div class="in">
+<div class="row right">
+<div><h2>See what Azure is costing and exposing</h2><p>Find machines that are stopped but still billed, resources nothing uses, ports open to the internet, missing backups, and accounts without MFA.</p><p>Sign in through your browser, so MFA works as usual. The Azure tools only read, apart from starting, stopping and restarting virtual machines.</p></div>
+<div class="shot"><img src="img/azure.png" srcset="img/azure-1x.png 1240w, img/azure.png 2480w" sizes="(max-width:600px) 680px, (max-width:900px) 90vw, 780px" width="2480" height="1560" loading="lazy" alt="Azure virtual machines in the dark theme, with one machine marked Stopped, still billed. Sample data."></div>
+</div>
+</div></section>
+
+<section class="band" id="security"><div class="in">
+<div class="head"><h2>What it does with your access</h2><p>AdminTools holds powerful accounts, so here is how it treats them.</p></div>
+<dl>
+<div><dt>Saved credentials</dt><dd>Encrypted with Windows data protection (DPAPI) for your Windows account, in a separate vault for each client. Another user, or a copy on another computer, can’t open them.</dd></div>
+<div><dt>Copied passwords</dt><dd>Kept out of clipboard history and cleared after 30 seconds.</dd></div>
+<div><dt>Active Directory</dt><dd>Traffic is always signed and encrypted, including from a PC outside the domain.</dd></div>
+<div><dt>Remote computers</dt><dd>Uses Windows Remote Management, over HTTPS if you choose. No agent to install.</dd></div>
+<div><dt>Azure and Entra</dt><dd>You sign in on Microsoft’s own page, so AdminTools never sees your password. You can use your own app registration to control what it may read.</dd></div>
+<div><dt>Changes</dt><dd>Risky actions ask first and name exactly what will change, with No as the default. They are written to the client’s audit log.</dd></div>
+<div><dt>Telemetry</dt><dd>None. Tools that need an outside service contact it directly, such as rdap.org for domain expiry or Cloudflare for the internet speed test.</dd></div>
+</dl>
+</div></section>
+
+<section class="band color"><div class="in">
+<ul class="figures">
+<li><b>29 MB</b>One program file, with no .NET runtime to install</li>
+<li><b>0.2 s</b>From starting it to a window on screen</li>
+<li><b>1.1 s</b>To scan 254 addresses</li>
+<li><b>49 ms</b>To sort a list of 20,000 rows</li>
+</ul>
+<p class="small">Measured on our development PC in December 2026. The scan ran on a virtual lab network with two devices, so real networks can take longer.</p>
+</div></section>
+
+<section class="band" id="tools"><div class="in">
+<div class="head"><h2>All 86 tools</h2></div>
+<div class="find" hidden><label for="find">Find a tool</label><input id="find" type="search" autocomplete="off" placeholder="Try lockout, MFA or slow internet"><output id="count" for="find"></output></div>
+<section class="group" data-name="Network"><h3>Network <span>20</span></h3><ul>
+<li data-also="internet down diagnose public ip captive portal proxy"><b>Connection check</b> Finds where a connection breaks: adapter, gateway, DNS or internet</li>
+<li data-also="latency uptime icmp"><b>Ping monitor</b> Watches many hosts at once, with loss and delay</li>
+<li data-also="tracert path hops"><b>Traceroute</b> Shows each router on the way to a host</li>
+<li data-also="mtr pingplotter packet loss jitter winmtr pathping"><b>Path monitor</b> Finds the hop where loss and delay begin, over time</li>
+<li data-also="uptime down tcp http outage port check"><b>Service monitor</b> Watches ports and web pages, and records outages</li>
+<li data-also="bandwidth bufferbloat cloudflare mbps slow internet"><b>Internet speed test</b> Download, upload, and delay on a busy line</li>
+<li data-also="iperf iperf3 lan bandwidth throughput cable"><b>Network speed test</b> Speed between two computers. Works with iperf3</li>
+<li data-also="discover arp mac subnet sweep"><b>IP scanner</b> Finds the devices on a network</li>
+<li data-also="nmap tcp firewall open"><b>Port scanner</b> Tests which TCP ports accept a connection</li>
+<li data-also="vpn packet size fragmentation mss"><b>MTU finder</b> Finds the largest packet that gets through, for VPN trouble</li>
+<li data-also="bandwidth usage throughput"><b>Live traffic</b> Speed of each adapter on this PC, live</li>
+<li data-also="ntp clock drift w32tm kerberos"><b>Time servers</b> Compares this PC's clock with time servers</li>
+<li data-also="cidr mask vlsm ip"><b>Subnet calculator</b> Works out and splits IPv4 networks</li>
+<li data-also="supernet summarize aggregate cidr vpn conflict route"><b>Subnet overlaps</b> Finds networks that clash, and shortens lists of networks</li>
+<li data-also="switch port mapper mac table lldp cdp walk oid printer router interface"><b>SNMP device viewer</b> Switch ports, errors, neighbors, and what is plugged in where</li>
+<li data-also="wireless wlan ssid bssid channel signal"><b>Wi-Fi analyzer</b> Networks in range, with signal, channel and security</li>
+<li data-also="rogue dhcp discover lease"><b>DHCP server finder</b> Lists every DHCP server, including stray ones</li>
+<li data-also="log server cisco firewall udp 514"><b>Syslog receiver</b> Shows log messages from network devices, live</li>
+<li data-also="ipconfig dhcp flushdns renew"><b>Network adapters</b> This PC's adapters. Flush DNS and renew addresses</li>
+<li data-also="wol magic packet"><b>Wake-on-LAN</b> Turns on a computer over the network</li>
+</ul></section>
+<section class="group" data-name="Internet and email"><h3>Internet and email <span>11</span></h3><ul>
+<li data-also="nslookup dig mx txt cname reverse"><b>DNS lookup</b> All record types, from one or several servers</li>
+<li data-also="dns spread change worldwide"><b>DNS propagation</b> Asks public DNS servers around the world at once</li>
+<li data-also="spf dkim dmarc mx spam spoofing mta-sts deliverability"><b>Email domain check</b> SPF, DKIM, DMARC and mail servers of a domain</li>
+<li data-also="rbl dnsbl spam reputation spamhaus"><b>Blacklist check</b> Is a mail server on a spam blacklist?</li>
+<li data-also="phishing received message trace analyze"><b>Email header reader</b> Route, delays and authentication of a received email</li>
+<li data-also="ssl tls https expiry expire san"><b>Certificate check</b> Expiry, names and trust of many TLS certificates</li>
+<li data-also="http status redirect hsts headers slow"><b>Website check</b> Redirects, response time and security headers</li>
+<li data-also="rdap registrar renewal whois"><b>Domain expiry</b> When domains expire, and who they are registered with</li>
+<li data-also="owner registrar abuse"><b>Whois</b> Who registered a domain or IP address</li>
+<li data-also="office 365 entra azure ad tenant id federation"><b>Microsoft 365 tenant</b> Tenant ID, region and sign-in type of a domain</li>
+<li data-also="office 365 endpoints firewall blocked teams outlook proxy"><b>Microsoft 365 connectivity</b> Tests every address that Outlook, Teams and SharePoint need</li>
+</ul></section>
+<section class="group" data-name="Active Directory"><h3>Active Directory <span>7</span></h3><ul>
+<li data-also="users computers groups password unlock aduc onboarding"><b>AD accounts</b> Find, reset, unlock, move and create accounts</li>
+<li data-also="inactive expired empty groups export"><b>AD reports</b> Locked, stale, disabled, expiring and more</li>
+<li data-also="fsmo functional level pdc sites"><b>Domain overview</b> Domain controllers, FSMO roles, password rules and counts</li>
+<li data-also="domain admins privileged audit"><b>Administrators</b> Everyone with administrator rights, including through nested groups</li>
+<li data-also="kerberoast audit hardening delegation krbtgt"><b>AD security check</b> Looks for risky accounts and settings that attackers use. Changes nothing</li>
+<li data-also="gpo gpmc links"><b>Group Policies</b> Every Group Policy, its status and where it is linked</li>
+<li data-also="bitlocker laps local administrator"><b>Recovery keys</b> BitLocker recovery passwords and LAPS passwords</li>
+</ul></section>
+<section class="group" data-name="Computers"><h3>Computers <span>14</span></h3><ul>
+<li data-also="remote desktop rdp powershell ssh reboot shutdown system info"><b>Computer overview</b> Hardware, uptime, disks and users. Restart or shut down</li>
+<li data-also="bitlocker defender firewall patch reboot"><b>Health and security</b> Pending restart, updates, firewall, antivirus, encryption and disks</li>
+<li data-also="restart spooler"><b>Services</b> Start, stop and restart services</li>
+<li data-also="task manager kill"><b>Processes</b> What is running, with memory use. End a process</li>
+<li data-also="event viewer errors crash"><b>Event logs</b> Errors and warnings from the System and Application logs</li>
+<li data-also="lockout source 4740 4625 failed logon security log"><b>Sign-in problems</b> What locked an account out, and failed sign-ins</li>
+<li data-also="apps inventory programs uninstall"><b>Installed software</b> Programs installed for all users, with versions</li>
+<li data-also="disk space smart ssd full"><b>Storage</b> Free space on each drive, and the health of the disks</li>
+<li data-also="netstat tcpview arp route listening"><b>Connections and routes</b> Open connections by program, listening ports, routes and neighbors</li>
+<li data-also="smb file server locked file sessions"><b>Shares and open files</b> Shared folders, and who has which file open</li>
+<li data-also="task scheduler cron"><b>Scheduled tasks</b> What runs on a schedule, and as whom</li>
+<li data-also="autoruns msconfig boot"><b>Startup programs</b> What starts when someone signs in</li>
+<li data-also="local admin users sam"><b>Local accounts</b> Local administrators and accounts on one computer</li>
+<li data-also="device manager driver"><b>Device problems</b> Hardware with a missing or failing driver</li>
+</ul></section>
+<section class="group" data-name="Azure and Entra"><h3>Azure and Entra <span>20</span></h3><ul>
+<li data-also="entra connect azure tenant id subscription"><b>Tenant overview</b> Tenant, sync with Active Directory, user counts and subscriptions</li>
+<li data-also="vm deallocate power"><b>Azure virtual machines</b> All machines with their addresses. Start, stop and restart</li>
+<li data-also="inventory tags resource group"><b>Azure resources</b> Everything in every subscription, in one searchable list</li>
+<li data-also="orphaned waste unattached disk savings cost cleanup"><b>Unused Azure resources</b> Disks, addresses and more that nothing uses, and may still cost money</li>
+<li data-also="billing invoice spend budget"><b>Azure costs</b> What was spent this month and last, by service or resource group</li>
+<li data-also="nsg network security group firewall rdp ssh exposed audit"><b>Open to the internet</b> Security group rules that let the internet reach your machines</li>
+<li data-also="vnet subnet peering public ip nsg route table"><b>Azure networks</b> Networks, subnets with free addresses, peerings and public addresses</li>
+<li data-also="service tag ip range region"><b>Azure address finder</b> Which Azure service, region or resource owns an IP address</li>
+<li data-also="recovery services vault restore point"><b>Azure backups</b> Machines without a backup, old backups and failed jobs</li>
+<li data-also="audit activity log who deleted"><b>Azure changes</b> What was changed in Azure, when and by whom</li>
+<li data-also="service health advisor defender recommendations outage maintenance"><b>Azure health and advice</b> Outages that affect you, and advice on cost, security and reliability</li>
+<li data-also="rbac owner contributor role assignment iam"><b>Azure access</b> Who has which role on subscriptions and resources</li>
+<li data-also="azure ad stale inactive guest last sign-in license"><b>Entra users</b> Inactive accounts, guests, and licenses on disabled accounts</li>
+<li data-also="multi-factor authentication methods passwordless authenticator"><b>MFA status</b> Who has no MFA, or only a weak kind. Administrators first</li>
+<li data-also="sign-in log failed logon conditional access audit"><b>Entra sign-ins</b> Failed and successful sign-ins, with the reason and place</li>
+<li data-also="office 365 sku unused subscription"><b>Microsoft 365 licenses</b> Licenses bought, used and left over</li>
+<li data-also="app registration client secret saml sso expiry"><b>App secrets and certificates</b> When app secrets and single sign-on certificates expire</li>
+<li data-also="global administrator privileged role"><b>Entra administrators</b> Who holds which administrator role</li>
+<li data-also="conditional access policy mfa block legacy"><b>Conditional access</b> Every policy, whom it covers and what it asks for</li>
+<li data-also="intune hybrid joined stale compliant"><b>Entra devices</b> Joined and registered devices, and those no longer used</li>
+</ul></section>
+<section class="group" data-name="Utilities"><h3>Utilities <span>11</span></h3><ul>
+<li data-also="sysinternals putty rsat launcher mmc winscp"><b>External tools</b> Opens Windows consoles, Sysinternals, Wireshark and your own tools</li>
+<li data-also="hresult ntstatus err lookup sid 0x"><b>Error and event codes</b> Explains Windows errors, SIDs and event IDs</li>
+<li data-also="sfc dism gpupdate dcdiag repadmin snippets cheat sheet"><b>Command library</b> Useful repair, network and domain commands to copy</li>
+<li data-also="random secret"><b>Password generator</b> Strong random passwords, made on this PC</li>
+<li data-also="sha256 md5 checksum"><b>File hashes</b> Checks that a download is genuine</li>
+<li data-also="base64 jwt token json xml html"><b>Encode and decode</b> Base64, URL, hex, JWT, JSON, XML and PowerShell commands</li>
+<li data-also="filetime unix epoch lastlogon pwdlastset"><b>Time converter</b> Reads Active Directory, Unix and other time values</li>
+<li data-also="pem csr x509 thumbprint"><b>Certificate reader</b> Reads a certificate or request you paste</li>
+<li data-also="copy migrate file server mirror"><b>Robocopy builder</b> Builds a safe command to copy or mirror folders</li>
+<li data-also="tcp udp firewall"><b>Port reference</b> Which service uses which port</li>
+<li data-also="security log audit"><b>Event ID reference</b> Windows event IDs worth knowing</li>
+</ul></section>
+<section class="group" data-name="Client"><h3>Client <span>3</span></h3><ul>
+<li data-also="hosts edit profile"><b>Client details</b> Computers, domains, sites and subnets of this client</li>
+<li data-also="vault passwords"><b>Credentials</b> Encrypted accounts for this client</li>
+<li data-also="history activity"><b>Audit log</b> What was done for this client, and when</li>
+</ul></section>
+</div></section>
+
+<section class="band field" id="status"><div class="in split">
+<div><h2>Where it stands</h2><a class="button" href="https://github.com/Ursader/admintools-site">Follow on GitHub</a></div>
+<dl>
+<div><dt>Working now</dt><dd>All 86 tools are built. The Active Directory and remote management functions are tested against a Windows Server lab.</dd></div>
+<div><dt>Before release</dt><dd>Azure and Entra have been tested only with sample data and still need testing with live tenants. A signed installer and sign-in to the app with MFA are also planned.</dd></div>
+<div><dt>You will need</dt><dd>Windows 11, and a network path to what you manage, such as the office network or a client’s VPN. Windows 10 is not tested yet.</dd></div>
+</dl>
+</div></section>
+</main>
+<footer><div class="in"><p>Screenshots show sample and lab data. AdminTools is an independent project, not affiliated with or endorsed by Microsoft. Microsoft, Windows, Active Directory, Azure and Entra are trademarks of the Microsoft group of companies.</p><p><a href="https://github.com/Ursader/admintools-site">GitHub</a></p></div></footer>
+<script src="site.js"></script>
+</body>
+</html>
